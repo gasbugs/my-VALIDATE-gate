@@ -17,4 +17,6 @@ Each skill returns exactly one verdict label: **통과**, **불통**, or **보�
 
 These skills do not include a vulnerability, test harness, credentials, or a fixed toolchain. Give each skill the target repository, reported behavior, available evidence and any scope or scoring rules. Skills do not authorize exploitation of live systems or sending a report; obtain task authorization for those actions separately.
 
-Example result: [Subscribe to Comments lab](validation/wordpress-xss-lab.md).
+Illustrative result only, not a verdict template: [Subscribe to Comments lab](validation/wordpress-xss-lab.md).
+
+[Generality review and targeted changes](validation/generality-review.md).
